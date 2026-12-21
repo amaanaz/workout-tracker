@@ -1,6 +1,6 @@
-### Workout Tracker — Baba & Mumma
+### Workout Tracker
 
-A small PWA-style app for the family workout plan. Two users (Baba, Mumma), each with a 4-week full plan:
+A small PWA-style app for the family workout plan. Two users, each with a 4-week full plan:
 
 - **Week 1–4** plans from `public/data/userN/weeks/weekN.json` — strength on Sun/Tue/Thu, balance & stamina on Mon/Wed.
 - The week pills at the top of the app switch between them (default: Week 1); the choice is remembered per user in browser localStorage.
