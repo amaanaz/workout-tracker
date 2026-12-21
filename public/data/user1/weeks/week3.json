@@ -1,0 +1,614 @@
+{
+  "sunday": [
+    {
+      "id": "u1-sun-1",
+      "name": "Seated march",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-seated-march.gif",
+      "notes": "Warm-up. Sit tall and lift one knee a little, then the other. Breathe normally. Helps: front of hips and thighs; warms the knees for walking."
+    },
+    {
+      "id": "u1-sun-2",
+      "name": "Heel and toe pumps",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-heel-and-toe-pumps.gif",
+      "notes": "Warm-up. Feet flat. Lift both heels, lower, then lift both toes. Helps: ankles and calves; eases stiff feet."
+    },
+    {
+      "id": "u1-sun-3",
+      "name": "Seated pelvic tilts",
+      "sets": 1,
+      "reps": 12,
+      "gifFile": "baba-seated-pelvic-tilts.gif",
+      "notes": "Warm-up. Slowly arch your lower back, then gently round it. Keep it small. Helps: lower back; loosens stiffness from sitting."
+    },
+    {
+      "id": "u1-sun-4",
+      "name": "Shoulder rolls",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-shoulder-rolls.gif",
+      "notes": "Warm-up. Lift shoulders up, roll them back, then let them drop. Helps: shoulders and upper back; eases tightness."
+    },
+    {
+      "id": "u1-sun-5",
+      "name": "Shoulder blade squeeze",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-shoulder-blade-squeeze.gif",
+      "notes": "Warm-up. Elbows bent. Pull them back and squeeze, then let go. Helps: upper back; better posture with no gripping."
+    },
+    {
+      "id": "u1-sun-6",
+      "name": "Chair squat holding a weight",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-chair-squat-holding-a-weight.gif",
+      "notes": "Strength. Use one 5 kg weight. Hold one weight at your chest. Stand up without your hands, sit down slowly. Helps: thighs and hips; real strength for stairs and getting up. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-sun-7",
+      "name": "Counter push-up",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-counter-push-up.gif",
+      "notes": "Strength. Hands on the counter edge, body straight. Lower your chest, then push away. Helps: chest, arms and shoulders; harder than a wall push-up. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-sun-8",
+      "name": "Step-up on the bottom stair",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-step-up-on-the-bottom-stair.gif",
+      "notes": "Strength. Do the repetitions on each side. Hold the rail. Step up with one foot, stand tall, step down slowly. Helps: thighs and hips; makes stairs and kerbs easier. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-sun-9",
+      "name": "One-arm row at the counter",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-one-arm-row-at-the-counter.gif",
+      "notes": "Strength. Do the repetitions on each side. Use one 5 kg weight. One hand on the counter, back flat. Pull the weight to your hip, lower slowly. Helps: upper back and arms; protects the lower back. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-sun-10",
+      "name": "Hammer curl",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-hammer-curl.gif",
+      "notes": "Strength. Use 5 kg in each hand. Thumbs up, elbows by your sides. Lift the weights, lower slowly. Helps: upper arms; makes carrying bags easier. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-sun-11",
+      "name": "Standing bird-dog",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-standing-bird-dog.gif",
+      "notes": "Strength. Do the repetitions on each side. Hand on the counter. Reach one arm forward and the opposite leg back, then return. Helps: lower back and core; supports the spine. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-sun-12",
+      "name": "Calf stretch at the wall",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-calf-stretch-at-the-wall.gif",
+      "notes": "Cool-down. Hold 30 seconds on each side. One foot back, heel down, knee straight. Lean in until the calf pulls. Helps: calf and heel; takes strain off the foot."
+    },
+    {
+      "id": "u1-sun-13",
+      "name": "Back-of-thigh stretch",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-back-of-thigh-stretch.gif",
+      "notes": "Cool-down. Hold 30 seconds on each side. One heel forward, knee soft. Lean forward slightly with a straight back. Helps: back of thigh; eases pull on the lower back."
+    },
+    {
+      "id": "u1-sun-14",
+      "name": "Seated march",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-seated-march.gif",
+      "notes": "Cool-down. Sit tall and lift one knee a little, then the other. Breathe normally. Helps: front of hips and thighs; warms the knees for walking."
+    },
+    {
+      "id": "u1-sun-15",
+      "name": "Slow belly breathing",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-slow-belly-breathing.gif",
+      "notes": "Cool-down. Continue for 2 minutes. Hands on your belly. In through the nose, longer out through the mouth. Helps: brings heart rate and breathing down gently."
+    }
+  ],
+  "monday": [
+    {
+      "id": "u1-mon-1",
+      "name": "Seated march",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-seated-march.gif",
+      "notes": "Warm-up. Sit tall and lift one knee a little, then the other. Breathe normally. Helps: front of hips and thighs; warms the knees for walking."
+    },
+    {
+      "id": "u1-mon-2",
+      "name": "Heel and toe pumps",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-heel-and-toe-pumps.gif",
+      "notes": "Warm-up. Feet flat. Lift both heels, lower, then lift both toes. Helps: ankles and calves; eases stiff feet."
+    },
+    {
+      "id": "u1-mon-3",
+      "name": "Seated pelvic tilts",
+      "sets": 1,
+      "reps": 12,
+      "gifFile": "baba-seated-pelvic-tilts.gif",
+      "notes": "Warm-up. Slowly arch your lower back, then gently round it. Keep it small. Helps: lower back; loosens stiffness from sitting."
+    },
+    {
+      "id": "u1-mon-4",
+      "name": "Shoulder rolls",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-shoulder-rolls.gif",
+      "notes": "Warm-up. Lift shoulders up, roll them back, then let them drop. Helps: shoulders and upper back; eases tightness."
+    },
+    {
+      "id": "u1-mon-5",
+      "name": "Shoulder blade squeeze",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-shoulder-blade-squeeze.gif",
+      "notes": "Warm-up. Elbows bent. Pull them back and squeeze, then let go. Helps: upper back; better posture with no gripping."
+    },
+    {
+      "id": "u1-mon-6",
+      "name": "Standing march",
+      "sets": 3,
+      "reps": 1,
+      "gifFile": "baba-standing-march.gif",
+      "notes": "Stamina. Continue for 45 seconds. Stand tall and march briskly on the spot, lifting the knees and swinging the arms. Helps: heart and lungs; builds stamina for longer walks. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-mon-7",
+      "name": "Band side walk",
+      "sets": 3,
+      "reps": 1,
+      "gifFile": "baba-band-side-walk.gif",
+      "notes": "Balance. Continue for 40 seconds. Band around the ankles, knees slightly bent. Step sideways along the counter, then back. Helps: outer hips and thighs; steadier on your feet. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-mon-8",
+      "name": "Split squat at the counter",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-split-squat-at-the-counter.gif",
+      "notes": "Balance. Do the repetitions on each side. One foot forward, back heel up, hand on the counter. Bend both knees a little, rise. Helps: thighs and hips; balance and power for walking. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-mon-9",
+      "name": "One-leg stand",
+      "sets": 3,
+      "reps": 1,
+      "gifFile": "baba-one-leg-stand.gif",
+      "notes": "Balance. Hold 40 seconds on each side. Fingertips on the counter. Lift one foot and stand tall on the other. Helps: ankles and hips; helps prevent falls. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-mon-10",
+      "name": "Side leg raise with band",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-side-leg-raise-with-band.gif",
+      "notes": "Mobility. Do the repetitions on each side. Band around the ankles, hands on the counter. Lift one leg out to the side, lower slowly. Helps: outer hips; steadier walking and turning. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-mon-11",
+      "name": "One-leg heel raise",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-one-leg-heel-raise.gif",
+      "notes": "Mobility. Do the repetitions on each side. Hands on the counter, one foot lifted. Rise onto the toes of the other foot, lower slowly. Helps: calves and ankles; stronger push-off when walking. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-mon-12",
+      "name": "Calf stretch at the wall",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-calf-stretch-at-the-wall.gif",
+      "notes": "Cool-down. Hold 30 seconds on each side. One foot back, heel down, knee straight. Lean in until the calf pulls. Helps: calf and heel; takes strain off the foot."
+    },
+    {
+      "id": "u1-mon-13",
+      "name": "Back-of-thigh stretch",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-back-of-thigh-stretch.gif",
+      "notes": "Cool-down. Hold 30 seconds on each side. One heel forward, knee soft. Lean forward slightly with a straight back. Helps: back of thigh; eases pull on the lower back."
+    },
+    {
+      "id": "u1-mon-14",
+      "name": "Seated march",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-seated-march.gif",
+      "notes": "Cool-down. Sit tall and lift one knee a little, then the other. Breathe normally. Helps: front of hips and thighs; warms the knees for walking."
+    },
+    {
+      "id": "u1-mon-15",
+      "name": "Slow belly breathing",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-slow-belly-breathing.gif",
+      "notes": "Cool-down. Continue for 2 minutes. Hands on your belly. In through the nose, longer out through the mouth. Helps: brings heart rate and breathing down gently."
+    }
+  ],
+  "tuesday": [
+    {
+      "id": "u1-tue-1",
+      "name": "Seated march",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-seated-march.gif",
+      "notes": "Warm-up. Sit tall and lift one knee a little, then the other. Breathe normally. Helps: front of hips and thighs; warms the knees for walking."
+    },
+    {
+      "id": "u1-tue-2",
+      "name": "Heel and toe pumps",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-heel-and-toe-pumps.gif",
+      "notes": "Warm-up. Feet flat. Lift both heels, lower, then lift both toes. Helps: ankles and calves; eases stiff feet."
+    },
+    {
+      "id": "u1-tue-3",
+      "name": "Seated pelvic tilts",
+      "sets": 1,
+      "reps": 12,
+      "gifFile": "baba-seated-pelvic-tilts.gif",
+      "notes": "Warm-up. Slowly arch your lower back, then gently round it. Keep it small. Helps: lower back; loosens stiffness from sitting."
+    },
+    {
+      "id": "u1-tue-4",
+      "name": "Shoulder rolls",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-shoulder-rolls.gif",
+      "notes": "Warm-up. Lift shoulders up, roll them back, then let them drop. Helps: shoulders and upper back; eases tightness."
+    },
+    {
+      "id": "u1-tue-5",
+      "name": "Shoulder blade squeeze",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-shoulder-blade-squeeze.gif",
+      "notes": "Warm-up. Elbows bent. Pull them back and squeeze, then let go. Helps: upper back; better posture with no gripping."
+    },
+    {
+      "id": "u1-tue-6",
+      "name": "Chair squat holding a weight",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-chair-squat-holding-a-weight.gif",
+      "notes": "Strength. Use one 5 kg weight. Hold one weight at your chest. Stand up without your hands, sit down slowly. Helps: thighs and hips; real strength for stairs and getting up. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-tue-7",
+      "name": "Counter push-up",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-counter-push-up.gif",
+      "notes": "Strength. Hands on the counter edge, body straight. Lower your chest, then push away. Helps: chest, arms and shoulders; harder than a wall push-up. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-tue-8",
+      "name": "Step-up on the bottom stair",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-step-up-on-the-bottom-stair.gif",
+      "notes": "Strength. Do the repetitions on each side. Hold the rail. Step up with one foot, stand tall, step down slowly. Helps: thighs and hips; makes stairs and kerbs easier. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-tue-9",
+      "name": "One-arm row at the counter",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-one-arm-row-at-the-counter.gif",
+      "notes": "Strength. Do the repetitions on each side. Use one 5 kg weight. One hand on the counter, back flat. Pull the weight to your hip, lower slowly. Helps: upper back and arms; protects the lower back. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-tue-10",
+      "name": "Hammer curl",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-hammer-curl.gif",
+      "notes": "Strength. Use 5 kg in each hand. Thumbs up, elbows by your sides. Lift the weights, lower slowly. Helps: upper arms; makes carrying bags easier. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-tue-11",
+      "name": "Standing bird-dog",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-standing-bird-dog.gif",
+      "notes": "Strength. Do the repetitions on each side. Hand on the counter. Reach one arm forward and the opposite leg back, then return. Helps: lower back and core; supports the spine. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-tue-12",
+      "name": "Calf stretch at the wall",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-calf-stretch-at-the-wall.gif",
+      "notes": "Cool-down. Hold 30 seconds on each side. One foot back, heel down, knee straight. Lean in until the calf pulls. Helps: calf and heel; takes strain off the foot."
+    },
+    {
+      "id": "u1-tue-13",
+      "name": "Back-of-thigh stretch",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-back-of-thigh-stretch.gif",
+      "notes": "Cool-down. Hold 30 seconds on each side. One heel forward, knee soft. Lean forward slightly with a straight back. Helps: back of thigh; eases pull on the lower back."
+    },
+    {
+      "id": "u1-tue-14",
+      "name": "Seated march",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-seated-march.gif",
+      "notes": "Cool-down. Sit tall and lift one knee a little, then the other. Breathe normally. Helps: front of hips and thighs; warms the knees for walking."
+    },
+    {
+      "id": "u1-tue-15",
+      "name": "Slow belly breathing",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-slow-belly-breathing.gif",
+      "notes": "Cool-down. Continue for 2 minutes. Hands on your belly. In through the nose, longer out through the mouth. Helps: brings heart rate and breathing down gently."
+    }
+  ],
+  "wednesday": [
+    {
+      "id": "u1-wed-1",
+      "name": "Seated march",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-seated-march.gif",
+      "notes": "Warm-up. Sit tall and lift one knee a little, then the other. Breathe normally. Helps: front of hips and thighs; warms the knees for walking."
+    },
+    {
+      "id": "u1-wed-2",
+      "name": "Heel and toe pumps",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-heel-and-toe-pumps.gif",
+      "notes": "Warm-up. Feet flat. Lift both heels, lower, then lift both toes. Helps: ankles and calves; eases stiff feet."
+    },
+    {
+      "id": "u1-wed-3",
+      "name": "Seated pelvic tilts",
+      "sets": 1,
+      "reps": 12,
+      "gifFile": "baba-seated-pelvic-tilts.gif",
+      "notes": "Warm-up. Slowly arch your lower back, then gently round it. Keep it small. Helps: lower back; loosens stiffness from sitting."
+    },
+    {
+      "id": "u1-wed-4",
+      "name": "Shoulder rolls",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-shoulder-rolls.gif",
+      "notes": "Warm-up. Lift shoulders up, roll them back, then let them drop. Helps: shoulders and upper back; eases tightness."
+    },
+    {
+      "id": "u1-wed-5",
+      "name": "Shoulder blade squeeze",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-shoulder-blade-squeeze.gif",
+      "notes": "Warm-up. Elbows bent. Pull them back and squeeze, then let go. Helps: upper back; better posture with no gripping."
+    },
+    {
+      "id": "u1-wed-6",
+      "name": "Standing march",
+      "sets": 3,
+      "reps": 1,
+      "gifFile": "baba-standing-march.gif",
+      "notes": "Stamina. Continue for 45 seconds. Stand tall and march briskly on the spot, lifting the knees and swinging the arms. Helps: heart and lungs; builds stamina for longer walks. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-wed-7",
+      "name": "Band side walk",
+      "sets": 3,
+      "reps": 1,
+      "gifFile": "baba-band-side-walk.gif",
+      "notes": "Balance. Continue for 40 seconds. Band around the ankles, knees slightly bent. Step sideways along the counter, then back. Helps: outer hips and thighs; steadier on your feet. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-wed-8",
+      "name": "Split squat at the counter",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-split-squat-at-the-counter.gif",
+      "notes": "Balance. Do the repetitions on each side. One foot forward, back heel up, hand on the counter. Bend both knees a little, rise. Helps: thighs and hips; balance and power for walking. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-wed-9",
+      "name": "One-leg stand",
+      "sets": 3,
+      "reps": 1,
+      "gifFile": "baba-one-leg-stand.gif",
+      "notes": "Balance. Hold 40 seconds on each side. Fingertips on the counter. Lift one foot and stand tall on the other. Helps: ankles and hips; helps prevent falls. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-wed-10",
+      "name": "Side leg raise with band",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-side-leg-raise-with-band.gif",
+      "notes": "Mobility. Do the repetitions on each side. Band around the ankles, hands on the counter. Lift one leg out to the side, lower slowly. Helps: outer hips; steadier walking and turning. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-wed-11",
+      "name": "One-leg heel raise",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-one-leg-heel-raise.gif",
+      "notes": "Mobility. Do the repetitions on each side. Hands on the counter, one foot lifted. Rise onto the toes of the other foot, lower slowly. Helps: calves and ankles; stronger push-off when walking. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-wed-12",
+      "name": "Calf stretch at the wall",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-calf-stretch-at-the-wall.gif",
+      "notes": "Cool-down. Hold 30 seconds on each side. One foot back, heel down, knee straight. Lean in until the calf pulls. Helps: calf and heel; takes strain off the foot."
+    },
+    {
+      "id": "u1-wed-13",
+      "name": "Back-of-thigh stretch",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-back-of-thigh-stretch.gif",
+      "notes": "Cool-down. Hold 30 seconds on each side. One heel forward, knee soft. Lean forward slightly with a straight back. Helps: back of thigh; eases pull on the lower back."
+    },
+    {
+      "id": "u1-wed-14",
+      "name": "Seated march",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-seated-march.gif",
+      "notes": "Cool-down. Sit tall and lift one knee a little, then the other. Breathe normally. Helps: front of hips and thighs; warms the knees for walking."
+    },
+    {
+      "id": "u1-wed-15",
+      "name": "Slow belly breathing",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-slow-belly-breathing.gif",
+      "notes": "Cool-down. Continue for 2 minutes. Hands on your belly. In through the nose, longer out through the mouth. Helps: brings heart rate and breathing down gently."
+    }
+  ],
+  "thursday": [
+    {
+      "id": "u1-thu-1",
+      "name": "Seated march",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-seated-march.gif",
+      "notes": "Warm-up. Sit tall and lift one knee a little, then the other. Breathe normally. Helps: front of hips and thighs; warms the knees for walking."
+    },
+    {
+      "id": "u1-thu-2",
+      "name": "Heel and toe pumps",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-heel-and-toe-pumps.gif",
+      "notes": "Warm-up. Feet flat. Lift both heels, lower, then lift both toes. Helps: ankles and calves; eases stiff feet."
+    },
+    {
+      "id": "u1-thu-3",
+      "name": "Seated pelvic tilts",
+      "sets": 1,
+      "reps": 12,
+      "gifFile": "baba-seated-pelvic-tilts.gif",
+      "notes": "Warm-up. Slowly arch your lower back, then gently round it. Keep it small. Helps: lower back; loosens stiffness from sitting."
+    },
+    {
+      "id": "u1-thu-4",
+      "name": "Shoulder rolls",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-shoulder-rolls.gif",
+      "notes": "Warm-up. Lift shoulders up, roll them back, then let them drop. Helps: shoulders and upper back; eases tightness."
+    },
+    {
+      "id": "u1-thu-5",
+      "name": "Shoulder blade squeeze",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-shoulder-blade-squeeze.gif",
+      "notes": "Warm-up. Elbows bent. Pull them back and squeeze, then let go. Helps: upper back; better posture with no gripping."
+    },
+    {
+      "id": "u1-thu-6",
+      "name": "Chair squat holding a weight",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-chair-squat-holding-a-weight.gif",
+      "notes": "Strength. Use one 5 kg weight. Hold one weight at your chest. Stand up without your hands, sit down slowly. Helps: thighs and hips; real strength for stairs and getting up. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-thu-7",
+      "name": "Counter push-up",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-counter-push-up.gif",
+      "notes": "Strength. Hands on the counter edge, body straight. Lower your chest, then push away. Helps: chest, arms and shoulders; harder than a wall push-up. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-thu-8",
+      "name": "Step-up on the bottom stair",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-step-up-on-the-bottom-stair.gif",
+      "notes": "Strength. Do the repetitions on each side. Hold the rail. Step up with one foot, stand tall, step down slowly. Helps: thighs and hips; makes stairs and kerbs easier. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-thu-9",
+      "name": "One-arm row at the counter",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-one-arm-row-at-the-counter.gif",
+      "notes": "Strength. Do the repetitions on each side. Use one 5 kg weight. One hand on the counter, back flat. Pull the weight to your hip, lower slowly. Helps: upper back and arms; protects the lower back. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-thu-10",
+      "name": "Hammer curl",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-hammer-curl.gif",
+      "notes": "Strength. Use 5 kg in each hand. Thumbs up, elbows by your sides. Lift the weights, lower slowly. Helps: upper arms; makes carrying bags easier. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-thu-11",
+      "name": "Standing bird-dog",
+      "sets": 3,
+      "reps": 10,
+      "gifFile": "baba-standing-bird-dog.gif",
+      "notes": "Strength. Do the repetitions on each side. Hand on the counter. Reach one arm forward and the opposite leg back, then return. Helps: lower back and core; supports the spine. Rest 30 seconds between sets."
+    },
+    {
+      "id": "u1-thu-12",
+      "name": "Calf stretch at the wall",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-calf-stretch-at-the-wall.gif",
+      "notes": "Cool-down. Hold 30 seconds on each side. One foot back, heel down, knee straight. Lean in until the calf pulls. Helps: calf and heel; takes strain off the foot."
+    },
+    {
+      "id": "u1-thu-13",
+      "name": "Back-of-thigh stretch",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-back-of-thigh-stretch.gif",
+      "notes": "Cool-down. Hold 30 seconds on each side. One heel forward, knee soft. Lean forward slightly with a straight back. Helps: back of thigh; eases pull on the lower back."
+    },
+    {
+      "id": "u1-thu-14",
+      "name": "Seated march",
+      "sets": 1,
+      "reps": 15,
+      "gifFile": "baba-seated-march.gif",
+      "notes": "Cool-down. Sit tall and lift one knee a little, then the other. Breathe normally. Helps: front of hips and thighs; warms the knees for walking."
+    },
+    {
+      "id": "u1-thu-15",
+      "name": "Slow belly breathing",
+      "sets": 1,
+      "reps": 1,
+      "gifFile": "baba-slow-belly-breathing.gif",
+      "notes": "Cool-down. Continue for 2 minutes. Hands on your belly. In through the nose, longer out through the mouth. Helps: brings heart rate and breathing down gently."
+    }
+  ],
+  "friday": [],
+  "saturday": []
+}
